@@ -414,6 +414,16 @@ function getLabel1(productType, price) {
     return 'pods';
   }
 
+   // =========================
+  // Snus
+
+  if (
+    type === 'Снюс'
+  ) {
+
+    return 'pauch';
+  }
+
   // =========================
   // Стартові набори
 
