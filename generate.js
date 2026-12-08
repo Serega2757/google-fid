@@ -15,7 +15,7 @@ const SOURCE_URL =
 
   const labelMap = {
      "1.5k": "1500",
-     "23k": "GH23000",
+     "23": "GH23000",
      "25k": "Raya D3 25000",
     "1500 Ultra": "1500",
     "1500": "1500",
